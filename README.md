@@ -1,8 +1,7 @@
-<p align="center">
-  <img src=".github/hopover-logo.svg" alt="HopOver" width="140" height="140">
-</p>
-
-<h1 align="center">HopOver for Android</h1>
+<h1 align="center">
+  <img src=".github/hopover-logo.svg" alt="" width="110" height="110"><br>
+  HopOver for Android
+</h1>
 
 <p align="center">
   <b>Free app for local clubs and meetups</b>, starting in Vilnius, Lithuania.<br>
