@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/hopover-icon.png" alt="HopOver" width="112" height="112">
+  <img src=".github/hopover-logo.svg" alt="HopOver" width="140" height="140">
 </p>
 
 <h1 align="center">HopOver for Android</h1>
